@@ -1,45 +1,21 @@
-## Process
+# eCal
 
-### 1. 📥 Clone the Repository
+Command line calendar with events
 
-> Open terminal app in the folder where you will download the code (Downloads) and type:
-> 
-> ```bash
-> git clone https://github.com/igorp74/eCal.git
-> cd eCal
-> ```
-   
-### 2. 📦 Install dependencies
-> Make sure Go is installed on your machine, then initialize app 
-> ```bash
-> go mod init ecal/app
-> ```
->
-> Now, we will add all necessary dependencies:
-> ```bash
-> go mod tidy
-> ```
+Inspired by win Calendar application by Horst Schaeffer https://www.horstmuc.de/wrem.htm#calendar
 
-### 3. ⚙️ Build the application
-> **Linux** environment
-> ```bash
-> go build -o ecal .
-> sudo cp todo /usr/local/bin
-> ```
+## Usage
+ `calendar` [options]
 
-> **Windows** environment
-> ```bash
-> go build -o ecal.exe .
-> ```
->
-> After build is done, either move executable into a folder on declared path, or add your path to the environment variable:
->
-> ```bash
-> setx /M PATH "%PATH%;<your-new-path>"
-> ```
+**Options**:
+|Flag|Description|Default|
+|:--|:--|--:|
+| `-display string` | What to display: 'calendar', 'events', or 'both' | "both" |
+| `-events string` | Path to the events file. | `"events.txt"` |
+| `-mondayFirst` | Set Monday as the first day of the week. | `true` |
+| `-month int` | Month for the calendar (1-12) | current month |
+| `-months int` | Number of months to display (1, 3, 6, or 12). (default 1) |
+| `-week int` | Week number for the calendar (1-53). If used with `-year`, overrides `-month`| |
+| `-weeknumbers` | Show week numbers. | `true` |
+| `-year int` | Year for the calendar. Also used with `-week`. | current year |
 
-
-### 4. 🚀 Start the application
-> ```bash
-> ecal
-> ```
