@@ -24,7 +24,7 @@
 > **Linux** environment
 > ```bash
 > go build -o ecal .
-> sudo cp todo /usr/local/bin
+> sudo cp ecal /usr/local/bin
 > ```
 
 > **Windows** environment
